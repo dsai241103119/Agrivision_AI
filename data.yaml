@@ -1,0 +1,43 @@
+names:
+- Apple Overripe
+- Apple Ripe
+- Apple Rotten
+- Apple Unripe
+- Banana Overripe
+- Banana Ripe
+- Banana Rotten
+- Banana Unripe
+- Grape Overripe
+- Grape Ripe
+- Grape Rotten
+- Grape Unripe
+- Mango Overripe
+- Mango Ripe
+- Mango Rotten
+- Mango Unripe
+- Melon Overripe
+- Melon Ripe
+- Melon Rotten
+- Melon Unripe
+- Orange Overripe
+- Orange Ripe
+- Orange Rotten
+- Orange Unripe
+- Peach Overripe
+- Peach Ripe
+- Peach Rotten
+- Peach Unripe
+- Pear Overripe
+- Pear Ripe
+- Pear Rotten
+- Pear Unripe
+nc: 32
+roboflow:
+  license: CC BY 4.0
+  project: fruitectives
+  url: https://universe.roboflow.com/fruitectives-team/fruitectives/dataset/2
+  version: 2
+  workspace: fruitectives-team
+test: ../test/images
+train: ../train/images
+val: ../valid/images
